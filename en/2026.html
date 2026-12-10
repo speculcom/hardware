@@ -156,8 +156,8 @@
 </aside>
 <main id="main">
 <section class="u26-hero"><div class="container">
-<p class="u26-kicker">Hardware · 2026 additions · 2026-11-26</p>
-<h1 class="u26-h1">Ten 2026 specs,<br/>with capacity, bandwidth and interconnect kept apart</h1>
+<p class="u26-kicker">Hardware · 2026 additions · 2026-12-10</p>
+<h1 class="u26-h1">Fifteen 2026 specs,<br/>with capacity, bandwidth and interconnect kept apart</h1>
 <p class="u26-lede">MN-Core L2000, Titania, Rubin, B300, MI455X, MI450X, TPU7x, Helios and Weiyun 1000Pro / 1000Ultra. They are often flattened into “how many TOPS”; this page separates per-GPU capacity, bandwidth, interconnect, rack and development stage.</p>
 <p class="u26-note">Vendor spec pages only; peaks are not measurements, and design targets are not production. NVFP4 and MXFP4 are not cross-compared, and per-GPU is not mixed with rack.</p>
 </div></section>
@@ -203,7 +203,15 @@
 <circle cx="120" cy="358" r="6" style="fill:var(--cat-rose)"></circle>
 <text class="vz-t-strong" x="140" y="363">AMD Helios</text>
 <text class="vz-t-dim" x="140" y="383">System / rack</text></svg><figcaption>By release / launch date, newest first; Helios is a rack entry and PFN L2000 is a development milestone.</figcaption></figure>
-<div class="u26-grid"><article class="u26-card" id="trainium3sr">
+<div class="u26-grid"><article class="u26-card" id="asus-ugen-b65-super">
+    <div class="u26-meta"><span class="u26-badge">2026-12-09</span><span class="u26-tag">GPU / local inference</span></div>
+    <h2>ASUS UGen Arc Pro B65 Super: 32GB ECC, four cards for 128GB of local AI</h2>
+    <p class="u26-p">ASUS announced the UGen Intel Arc Pro B65 Super 32GB on 9 December as the first AIB partner card for Intel’s Arc Pro B65 Super, already on sale in multiple regions since Intel’s 3 December launch. It carries 32GB of GDDR6 ECC memory, 160 XMX engines, up to 225 TOPS (INT8) and 608GB/s bandwidth, clocks up to 2,750MHz with TBP up to 280W. Up to four cards per system scale VRAM to 128GB, positioned for an "Agent Computer" that runs AI agents directly on the PC or workstation.</p>
+    <dl class="u26-dl"><dt>Memory</dt><dd>32GB GDDR6 ECC; up to four cards, 128GB</dd><dt>Compute</dt><dd>Up to 225 TOPS (INT8), 160 XMX engines; 608GB/s bandwidth</dd><dt>Clock / power</dt><dd>Up to 2,750MHz; TBP up to 280W</dd><dt>Internal tests</dt><dd>Up to 14% faster than standard Arc Pro B65 silicon; 13% faster LLM token generation, 12–15% image, 10–14% video</dd><dt>Tiers</dt><dd>1x 32GB (personal RAG, coding) → 2x 64GB (department) → 4x 128GB (multi-agent platform); official examples include gpt-oss-20b, Qwen3-32B, gpt-oss-120b</dd></dl>
+    <div class="u26-block"><b>Why it matters</b><p>32GB of ECC memory at 608GB/s moves the "run a 30B-class model locally" threshold down a notch; the four-card scaling and the official tier table (who each configuration fits, which models it runs) give enterprise local inference a checkable buying reference instead of a single TOPS number.</p></div>
+    <div class="u26-block u26-boundary"><b>Boundary / what it does not claim</b><p>The 13%, 12–15%, 10–14% and "up to 14%" figures are ASUS internal tests against standard B65 silicon, not reproduced here. The release gives no pricing or measured throughput; long-term ECC and four-card interconnect behavior under real inference load needs measurement. The model list is illustrative, not a support matrix.</p></div>
+    <p class="u26-src">Sources：<a href="https://press.asus.com/news/press-releases/asus-ugen-intel-arc-pro-b65-super-32gb-local-ai-gpu-meta-title-58-chars/" rel="noopener" target="_blank">ASUS official press release</a></p>
+  </article><article class="u26-card" id="trainium3sr">
     <div class="u26-meta"><span class="u26-badge">2026-12-01</span><span class="u26-tag">Inference system / cloud chip</span></div>
     <h2>AWS Trainium3SR: a dedicated SRAM chip takes over decode, Ergo hits 2,200 tok/s</h2>
     <p class="u26-p">AWS introduced Trainium3SR at re:Invent on 1 December: Trainium3 handles prefill while a dedicated SRAM-based chip handles decode, removing the HBM bottleneck of reading weights for every generated token. Ergo exceeds 400 tokens/s on Trainium3 alone and reaches 2,200 tokens/s with both chips (Turbo mode, limited preview, pricing not announced).</p>
